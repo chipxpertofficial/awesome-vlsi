@@ -43,6 +43,7 @@ Commercial resources are included where they are the de-facto standard, and mark
 - [GTKWave](https://github.com/gtkwave/gtkwave) / [Surfer](https://surfer-project.org/) — waveform viewers.
 - [UVM](https://www.accellera.org/downloads/standards/uvm) — the standard constrained-random verification methodology (needs a UVM-capable simulator).
 - [ChipXpert Lab](https://lab.chipxpert.in/) — free in-browser Verilog/SystemVerilog playground: simulate (Icarus Verilog), lint (Verilator), run Python **cocotb** and class-based SystemVerilog testbenches, synthesize (Yosys), and take RTL to gate-level — no install, no signup.
+- [GateMeld](https://gatemeld.com/) — zero-login browser & offline PWA digital logic simulator with 2–5 variable K-Map minimization, 40 automated logic challenges, and Verilog/SystemVerilog/VHDL testbench generation.
 
 ## Synthesis
 
